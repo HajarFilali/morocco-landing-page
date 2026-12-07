@@ -1,0 +1,32 @@
+[
+  {
+    "folder": "Landing-Pages/01-KLERMA-Proteine",
+    "name": "KLERMA Protéine 300 ml",
+    "french": "/?lang=fr",
+    "arabic": "/?lang=ar"
+  },
+  {
+    "folder": "Landing-Pages/02-INECTO",
+    "name": "INECTO pack / individual products",
+    "french": "/?lang=fr",
+    "arabic": "/?lang=ar"
+  },
+  {
+    "folder": "Landing-Pages/03-Mielle-Pack",
+    "name": "Mielle + applicator",
+    "french": "/index.html",
+    "arabic": "/ar/index.html"
+  },
+  {
+    "folder": "Landing-Pages/04-KLERMA-Serum-Pack",
+    "name": "KLERMA serum + applicator",
+    "french": "/index.html",
+    "arabic": "/ar/index.html"
+  },
+  {
+    "folder": "Landing-Pages/05-KLERMA-Serum-Alone",
+    "name": "KLERMA serum 100 ml alone",
+    "french": "/index.html",
+    "arabic": "/ar/index.html"
+  }
+]

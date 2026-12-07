@@ -1,0 +1,11 @@
+{
+  "tool": "built-in image_gen",
+  "prompt": "Create a new polished standalone KLERMA serum campaign from this reference. Preserve exactly the 100 ml dark amber dropper bottle, navy gold carton and typography identity. REMOVE the entire clear applicator comb and its oil. This new offer is ONLY the serum bottle with its retail carton, no accessory. Recompose bottle and carton centrally on dark stone podium, bottle foreground left and box behind right, both fully visible. Argan kernels rosemary lavender and golden oil dish frame bottom edges, refined navy/gold Moroccan beauty lighting with soft arch shadow and subtle brass detail. Wide landscape 3:2. Preserve bottle realistic proportions, label and 100ml volume; no extra products, no badge, no overlay text, no certificates. Luxury photoreal campaign, botanicals for ingredient storytelling.",
+  "source": "C:\\Users\\Brandshift 01\\.codex\\generated_images\\01a23c15-f976-7813-a0dd-870844a37004\\exec-8b5cacdb-3954-437e-b6df-301a9a87fba1.png",
+  "destination": "public/images/serum-solo-hero.png",
+  "reused": [
+    "klerma-serum-v2.webp",
+    "serum-ritual.webp",
+    "serum-formulation.webp"
+  ]
+}

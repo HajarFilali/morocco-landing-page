@@ -1,0 +1,167 @@
+.checkout-section{width:min(1240px,calc(100% - 64px));margin:72px auto;display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:56px;align-items:start;scroll-margin-top:110px;color:var(--color-ink);font-family:var(--market-body)}
+.checkout-product{position:sticky;top:112px;overflow:clip;border:1px solid var(--market-border);border-radius:12px;background:var(--market-surface)}
+.checkout-product-visual{height:360px;display:flex;align-items:center;justify-content:center;padding:28px}
+.checkout-product-visual>img{width:100%;height:100%;max-width:100%;object-fit:contain}
+.checkout-product-visual .market-product-bundle{width:100%;height:300px}
+.checkout-product-caption{padding:28px;border-top:1px solid var(--market-border);background:var(--color-paper)}
+.checkout-product-caption>span{font:500 11px/1.5 var(--market-body);text-transform:uppercase;letter-spacing:.1em;color:var(--market-muted)}
+.checkout-product-caption h3{font:500 24px/1.4 var(--market-display);letter-spacing:0;margin:8px 0 20px;overflow-wrap:anywhere}
+.checkout-product-caption ul{list-style:none;padding:0;margin:0;display:grid;gap:12px}
+.checkout-product-caption li{display:flex;align-items:flex-start;gap:10px;font:400 13px/1.6 var(--market-body);color:var(--market-muted)}
+.checkout-product-caption li svg{flex-shrink:0;margin-top:2px}
+.checkout-panel{padding:4px 0}
+.checkout-kicker{font:600 11px/1.6 var(--market-body)!important;text-transform:uppercase;letter-spacing:.1em;color:var(--market-muted);margin:0 0 12px}
+.checkout-panel h2,body dialog.checkout-dialog h2{font:400 38px/1.2 var(--market-display);letter-spacing:-.03em;text-transform:none;margin:0 0 20px;overflow-wrap:anywhere}
+.checkout-progress{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));list-style:none;margin:0 0 28px;padding:0 0 22px;border-bottom:1px solid var(--market-border);gap:10px}
+.checkout-progress li{display:flex;align-items:center;gap:7px;color:var(--market-muted);font:500 12px/1.4 var(--market-body)}
+.checkout-progress li>span{display:grid;place-items:center;width:24px;height:24px;flex-shrink:0;border:1px solid var(--market-border);border-radius:50%;font-size:11px}
+.checkout-progress li.current{color:var(--color-ink)}
+.checkout-progress li.current>span{border-color:var(--market-action);background:var(--market-action);color:var(--market-action-ink)}
+.checkout-form{display:grid;gap:24px;margin:0}
+.checkout-offers{margin:0;padding:0;border:0;min-width:0}
+.checkout-offers legend{font:600 14px/1.5 var(--market-body);color:var(--color-ink);margin-bottom:12px;padding:0}
+.checkout-offers>div{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
+.checkout-offers label{position:relative;display:flex;flex-direction:column;justify-content:center;gap:6px;min-width:0;min-height:84px;border:1px solid var(--market-border);border-radius:8px;padding:14px;color:var(--color-ink);font:500 14px/1.5 var(--market-body);cursor:pointer}
+.checkout-offers label.selected{border-color:var(--color-ink);box-shadow:inset 0 0 0 1px var(--color-ink);background:var(--market-surface)}
+.checkout-offers label>svg{position:absolute;top:9px;inset-inline-end:9px;color:var(--color-ink)}
+.checkout-offers label:focus-within{outline:3px solid var(--color-focus);outline-offset:3px}
+.checkout-offers input{position:absolute;opacity:0;width:1px;height:1px;min-height:0;padding:0;margin:0}
+.checkout-offers bdi{font-size:17px;font-weight:600;color:var(--color-ink)}
+.checkout-fields{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px 16px;min-width:0}
+.checkout-field{display:flex;flex-direction:column;align-items:stretch;gap:8px;min-width:0;color:var(--color-ink);font:500 14px/1.5 var(--market-body)}
+.checkout-field>span>small{font-size:12px;font-weight:400;color:var(--market-muted)}
+.checkout-field input,.checkout-field textarea{width:100%;min-width:0;min-height:50px;padding:13px 14px;border:1px solid var(--market-border);border-radius:7px;background:var(--color-paper);color:var(--color-ink);font:400 16px/1.5 var(--market-body);box-shadow:none;transition:border-color .15s}
+.checkout-field input::placeholder,.checkout-field textarea::placeholder{color:var(--market-muted);opacity:.8}
+.checkout-field input:focus,.checkout-field textarea:focus{border-color:var(--color-ink)}
+.checkout-field input[aria-invalid=true]{border-color:#ad3030}
+.checkout-field textarea{resize:vertical}
+.checkout-field .checkout-error{font:400 12px/1.6 var(--market-body);color:#a02d2d}
+.checkout-fields .checkout-input-help{grid-column:1/-1;font:400 12px/1.6 var(--market-body)!important;margin:-10px 0 0;color:var(--market-muted)}
+.checkout-notes{grid-column:1/-1;min-width:0}
+.checkout-notes summary{cursor:pointer;font:500 13px/1.5 var(--market-body);min-height:44px;display:flex;align-items:center;gap:8px;color:var(--market-muted)}
+.checkout-notes summary:before{content:'+';font-size:18px}
+.checkout-notes[open] summary:before{content:'−'}
+.checkout-notes .checkout-field{margin-top:8px}
+.checkout-total{display:grid;gap:12px;padding:20px 0;border-block:1px solid var(--market-border)}
+.checkout-total>div{display:flex;justify-content:space-between;align-items:baseline;gap:14px;font:400 14px/1.6 var(--market-body);color:var(--market-muted)}
+.checkout-total strong{font-weight:600;color:var(--color-ink);text-align:end}
+.checkout-total .checkout-total-final{padding-top:12px;border-top:1px solid var(--market-border);font-weight:600;color:var(--color-ink)}
+.checkout-total-final strong{font-size:19px}
+.checkout-total-final small{font-size:12px;font-weight:400;color:var(--market-muted);white-space:nowrap}
+.checkout-submit,.checkout-send{width:100%;min-height:52px;border-radius:8px;font-size:15px;cursor:pointer}
+.checkout-form .checkout-privacy{font:400 12px/1.7 var(--market-body)!important;color:var(--market-muted);margin:-10px 0 0}
+.checkout-contact{display:flex;flex-wrap:wrap;gap:10px 20px;margin-top:24px;padding-top:22px;border-top:1px solid var(--market-border);font:400 13px/1.6 var(--market-body);color:var(--market-muted)}
+.checkout-contact>span{width:100%}
+.checkout-contact a{display:inline-flex;align-items:center;gap:7px;min-height:44px;font-weight:500;color:var(--color-ink)}
+body dialog.checkout-dialog{position:fixed;inset:0;margin:auto;width:min(550px,calc(100% - 32px));max-width:none;max-height:calc(100dvh - 40px);padding:36px;border:1px solid var(--market-border);border-radius:16px;background:var(--color-paper);color:var(--color-ink);overflow-y:auto;overscroll-behavior:contain;font-family:var(--market-body);box-shadow:0 24px 100px #00000030}
+body dialog.checkout-dialog:not([open]){display:none}
+body dialog.checkout-dialog::backdrop{background:#14201c8c;backdrop-filter:blur(5px)}
+body dialog.checkout-dialog .checkout-kicker{padding-inline-end:30px;margin-bottom:14px}
+.checkout-close{position:absolute;top:14px;inset-inline-end:14px;width:44px;height:44px;display:grid;place-items:center;border:0;background:transparent;color:var(--color-ink);padding:10px;border-radius:6px;cursor:pointer}
+.checkout-close:hover{background:var(--market-surface)}
+body dialog.checkout-dialog h2{font-size:34px;line-height:1.25;margin-bottom:14px}
+body dialog.checkout-dialog .checkout-dialog-intro{font:400 15px/1.7 var(--market-body);color:var(--market-muted);margin:0 0 24px}
+body dialog.checkout-dialog .checkout-fields{grid-template-columns:minmax(0,1fr);gap:16px}
+body dialog.checkout-dialog .checkout-input-help{margin-top:-7px}
+body dialog.checkout-dialog .checkout-offers{margin-bottom:2px}
+body dialog.checkout-dialog .checkout-offers label{font-size:13px;padding:12px}
+body dialog.checkout-dialog .checkout-offers bdi{font-size:16px}
+body dialog.checkout-dialog .checkout-notes{grid-column:auto}
+.checkout-review-icon{display:grid;place-items:center;width:46px;height:46px;border:1px solid var(--market-border);border-radius:50%;margin-bottom:18px;background:var(--market-surface);color:var(--color-ink)}
+.checkout-review-product{display:flex;align-items:center;gap:16px;padding:16px;background:var(--market-surface);border:1px solid var(--market-border);border-radius:8px;margin-bottom:24px}
+.checkout-review-product img{width:54px;height:78px;object-fit:contain;flex-shrink:0}
+.checkout-review-product>div{display:flex;flex-direction:column;gap:6px;min-width:0}
+.checkout-review-product strong{font:500 14px/1.6 var(--market-body);overflow-wrap:anywhere}
+.checkout-review-product span{font:400 13px/1.6 var(--market-body);color:var(--market-muted)}
+.checkout-review-details{display:grid;gap:13px;margin:0 0 22px;font:400 14px/1.6 var(--market-body)}
+.checkout-review-details>div{display:grid;grid-template-columns:minmax(0,.75fr) minmax(0,1.25fr);gap:16px}
+.checkout-review-details dt{color:var(--market-muted)}
+.checkout-review-details dd{margin:0;color:var(--color-ink);text-align:end;overflow-wrap:anywhere;white-space:pre-wrap}
+.checkout-review-details bdi{unicode-bidi:isolate;direction:ltr}
+.checkout-edit{display:flex;align-items:center;justify-content:center;gap:8px;font:500 14px/1.5 var(--market-body);min-height:44px;border:0;background:transparent;color:var(--color-ink);width:100%;margin:16px 0;cursor:pointer}
+.checkout-send{margin:0 0 14px;white-space:normal}
+body dialog.checkout-dialog .checkout-final-note{font:400 12px/1.7 var(--market-body);color:var(--market-muted);margin:0}
+body dialog.checkout-dialog .checkout-handoff{font:500 13px/1.7 var(--market-body);padding:14px;background:var(--market-surface);border:1px solid var(--market-border);border-radius:8px;margin:16px 0 0}
+[dir=rtl] .checkout-section,[dir=rtl] body dialog.checkout-dialog,[dir=rtl] .checkout-section h2,[dir=rtl] .checkout-section h3,[dir=rtl] .checkout-section p,[dir=rtl] body dialog.checkout-dialog h2,[dir=rtl] body dialog.checkout-dialog p,[dir=rtl] body dialog.checkout-dialog label,[dir=rtl] body dialog.checkout-dialog button,[dir=rtl] body dialog.checkout-dialog a,[dir=rtl] .checkout-form label,[dir=rtl] .checkout-form input,[dir=rtl] .checkout-form textarea,[dir=rtl] .checkout-offers legend,[dir=rtl] .checkout-progress li,[dir=rtl] .checkout-contact,[dir=rtl] .checkout-total,[dir=rtl] .checkout-review-product strong,[dir=rtl] .checkout-review-product span,[dir=rtl] .checkout-review-details{font-family:var(--market-arabic)!important;letter-spacing:0;line-height:1.75}
+[dir=rtl] .checkout-section h2{font-size:32px;line-height:1.6}
+[dir=rtl] body dialog.checkout-dialog h2{font-size:28px;line-height:1.6}
+[dir=rtl] body dialog.checkout-dialog .checkout-edit svg{transform:scaleX(-1)}
+@media(max-width:1000px){.checkout-section{gap:32px;width:calc(100% - 40px);grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr)}.checkout-product-caption{padding:22px}.checkout-product-caption h3{font-size:21px}.checkout-product-visual{height:280px;padding:22px}.checkout-fields{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:760px){
+ .checkout-section{width:calc(100% - 32px);margin:40px auto;grid-template-columns:minmax(0,1fr);gap:26px}
+ .checkout-product{position:static;display:grid;grid-template-columns:minmax(0,.65fr) minmax(0,1.35fr);border-radius:9px}
+ .checkout-product-visual{height:100%;min-height:170px;padding:18px 10px}
+ .checkout-product-visual>img{width:100%;height:180px;object-fit:contain}
+ .checkout-product-visual .market-product-bundle{height:140px}
+ .checkout-product-caption{padding:20px 14px;border-top:0;border-inline-start:1px solid var(--market-border)}
+ .checkout-product-caption h3{font-size:18px;margin:6px 0 12px;line-height:1.45}
+ .checkout-product-caption li{font-size:12px;gap:7px}
+ .checkout-product-caption li svg{width:15px;height:15px}
+ .checkout-product-caption ul{gap:9px}
+ .checkout-product-caption>span{font-size:10px}
+ .checkout-panel{padding:0 4px}
+ .checkout-panel h2{font-size:32px;line-height:1.2}
+ .checkout-progress{gap:8px;margin-bottom:22px;padding-bottom:20px}
+ .checkout-progress li{font-size:11px;gap:5px;flex-wrap:wrap}
+ .checkout-progress li>span{width:22px;height:22px}
+ .checkout-form{gap:22px}
+ .checkout-offers>div{gap:8px}
+ .checkout-offers label{font-size:13px;padding:12px 10px;min-height:80px}
+ .checkout-offers bdi{font-size:15px}
+ .checkout-field{font-size:14px}
+ .checkout-field input,.checkout-field textarea{font-size:16px}
+ .checkout-total>div{font-size:13px;gap:12px}
+ .checkout-total-final strong{font-size:17px}
+ .checkout-total-final small{font-size:11px}
+ .checkout-submit,.checkout-send{font-size:14px;padding-inline:14px;gap:8px}
+ body dialog.checkout-dialog{width:calc(100% - 24px);max-height:calc(100dvh - 24px);padding:30px 20px 24px;border-radius:13px}
+ body dialog.checkout-dialog h2{font-size:30px}
+ body dialog.checkout-dialog .checkout-offers label{padding:12px 10px;font-size:13px}
+ body dialog.checkout-dialog .checkout-offers bdi{font-size:14px}
+ body dialog.checkout-dialog .checkout-kicker{font-size:10px!important}
+ .checkout-review-details>div{grid-template-columns:minmax(0,.7fr) minmax(0,1.3fr);gap:12px}
+ body dialog.checkout-dialog .checkout-dialog-intro{font-size:14px}
+ [dir=rtl] .checkout-section h2{font-size:28px}
+ [dir=rtl] .checkout-product-caption h3{font-size:17px}
+ [dir=rtl] body dialog.checkout-dialog h2{font-size:26px}
+}
+@media(prefers-reduced-motion:reduce){body dialog.checkout-dialog::backdrop{backdrop-filter:none}}
+
+body dialog.checkout-dialog .checkout-review-actions,body dialog.checkout-dialog .checkout-details-actions{position:sticky;bottom:-36px;margin-inline:-36px;padding:12px 36px 20px;background:var(--color-paper);border-top:1px solid var(--market-border);z-index:2;box-shadow:0 -8px 14px #00000005}
+body dialog.checkout-dialog .checkout-review-actions{margin-top:16px}
+body dialog.checkout-dialog .checkout-review-actions .checkout-edit{margin:0 0 8px;min-height:36px}
+body dialog.checkout-dialog .checkout-review-actions .checkout-send{margin:0}
+body dialog.checkout-dialog .checkout-details-actions{padding-top:16px}
+body dialog.checkout-dialog .checkout-final-note{margin-top:22px}
+body dialog.checkout-dialog .checkout-review-product{padding:12px;margin-bottom:20px}
+body dialog.checkout-dialog .checkout-review-product img{height:58px;width:44px}
+body dialog.checkout-dialog .checkout-review-details{gap:10px}
+@media(max-width:760px){body dialog.checkout-dialog .checkout-review-actions,body dialog.checkout-dialog .checkout-details-actions{bottom:-24px;margin-inline:-20px;padding:12px 20px 18px}body dialog.checkout-dialog .checkout-final-note{margin-top:18px}}
+
+/* Keep Arabic totals and captions legible without compressing letterforms. */
+[dir=rtl] .checkout-total>div{align-items:start;line-height:1.85}
+[dir=rtl] .checkout-total strong{text-align:end}
+[dir=rtl] .checkout-offers label{line-height:1.8}
+[dir=rtl] .checkout-product-caption h3{line-height:1.8}
+[dir=rtl] .checkout-progress li{line-height:1.7}
+@media(max-width:414px){
+ [dir=rtl] .checkout-product{grid-template-columns:minmax(0,1fr)}
+ [dir=rtl] .checkout-product-caption{border-inline-start:0;border-top:1px solid var(--market-border);padding:20px}
+ [dir=rtl] .checkout-product-visual{min-height:190px}
+ [dir=rtl] .checkout-product-caption h3{font-size:18px}
+ [dir=rtl] .checkout-product-caption li{font-size:13px;line-height:1.8}
+}
+
+.checkout-offers label.selected{background:var(--market-action);border-color:var(--market-action);box-shadow:none;color:var(--market-action-ink)}
+.checkout-offers label.selected :is(span,bdi,svg){color:var(--market-action-ink)!important}
+body dialog.checkout-dialog .checkout-close{inset:auto;top:12px;inset-inline-end:12px;z-index:3}
+body dialog.checkout-dialog .checkout-kicker{padding-inline-end:48px;overflow-wrap:anywhere;line-height:1.8!important;min-height:32px;text-transform:none}
+
+body dialog.checkout-dialog .checkout-review-product{background:color-mix(in srgb,var(--color-ink) 4%,var(--color-paper));color:var(--color-ink)}
+body dialog.checkout-dialog .checkout-review-product strong{color:var(--color-ink)}
+body dialog.checkout-dialog .checkout-review-product span{color:var(--market-muted)}
+
+/* The close control stays reachable while the mobile dialog scrolls. */
+body dialog.checkout-dialog .checkout-dialog-header{position:sticky;top:-36px;margin:-36px -36px 18px;padding:24px 36px 12px;background:var(--color-paper);z-index:4;border-bottom:1px solid var(--market-border)}
+body dialog.checkout-dialog .checkout-dialog-header .checkout-kicker{margin:0;min-height:32px}
+@media(max-width:760px){body dialog.checkout-dialog .checkout-dialog-header{top:-30px;margin:-30px -20px 18px;padding:20px 20px 12px}.checkout-send{white-space:nowrap}}

@@ -1,0 +1,62 @@
+[
+  {
+    "width": 1440,
+    "scroll": 1425,
+    "client": 1425,
+    "broken": [],
+    "overflow": []
+  },
+  {
+    "width": 1920,
+    "scroll": 1905,
+    "client": 1905,
+    "broken": [],
+    "overflow": []
+  },
+  {
+    "width": 768,
+    "scroll": 753,
+    "client": 753,
+    "broken": [],
+    "overflow": []
+  },
+  {
+    "width": 390,
+    "scroll": 390,
+    "client": 390,
+    "broken": [],
+    "overflow": []
+  },
+  {
+    "width": 320,
+    "scroll": 320,
+    "client": 320,
+    "broken": [],
+    "overflow": []
+  },
+  {
+    "menu": true
+  },
+  {
+    "menuClosed": true
+  },
+  {
+    "lang": "ar",
+    "dir": "rtl",
+    "scroll": 390,
+    "client": 390,
+    "heading": "علم العنايةلشعرأكثر جمالاً"
+  },
+  {
+    "faq": true
+  },
+  {
+    "comparisonKeyboard": "51"
+  },
+  {
+    "emptyFormInvalid": true
+  },
+  {
+    "formPrepared": true
+  }
+]

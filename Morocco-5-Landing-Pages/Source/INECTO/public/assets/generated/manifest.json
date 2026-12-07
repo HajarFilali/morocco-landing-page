@@ -1,0 +1,206 @@
+[
+  {
+    "file": "hero-desktop.webp",
+    "width": 1536,
+    "height": 864,
+    "bytes": 148382
+  },
+  {
+    "file": "hero-desktop-small.webp",
+    "width": 640,
+    "height": 360,
+    "bytes": 28618
+  },
+  {
+    "file": "hero-mobile.webp",
+    "width": 1024,
+    "height": 1536,
+    "bytes": 190482
+  },
+  {
+    "file": "hero-mobile-small.webp",
+    "width": 640,
+    "height": 960,
+    "bytes": 64410
+  },
+  {
+    "file": "product-shampoo.webp",
+    "width": 1448,
+    "height": 1086,
+    "bytes": 112758
+  },
+  {
+    "file": "product-shampoo-small.webp",
+    "width": 640,
+    "height": 480,
+    "bytes": 28318
+  },
+  {
+    "file": "product-mask.webp",
+    "width": 1448,
+    "height": 1086,
+    "bytes": 200282
+  },
+  {
+    "file": "product-mask-small.webp",
+    "width": 640,
+    "height": 480,
+    "bytes": 32256
+  },
+  {
+    "file": "product-serum.webp",
+    "width": 1448,
+    "height": 1086,
+    "bytes": 162034
+  },
+  {
+    "file": "product-serum-small.webp",
+    "width": 640,
+    "height": 480,
+    "bytes": 34606
+  },
+  {
+    "file": "hair-brilliance.webp",
+    "width": 1536,
+    "height": 768,
+    "bytes": 327034
+  },
+  {
+    "file": "hair-brilliance-small.webp",
+    "width": 640,
+    "height": 320,
+    "bytes": 46568
+  },
+  {
+    "file": "hair-softness.webp",
+    "width": 1536,
+    "height": 768,
+    "bytes": 221276
+  },
+  {
+    "file": "hair-softness-small.webp",
+    "width": 640,
+    "height": 320,
+    "bytes": 25798
+  },
+  {
+    "file": "hair-discipline.webp",
+    "width": 1536,
+    "height": 768,
+    "bytes": 107994
+  },
+  {
+    "file": "hair-discipline-small.webp",
+    "width": 640,
+    "height": 320,
+    "bytes": 14002
+  },
+  {
+    "file": "hair-suppleness.webp",
+    "width": 1536,
+    "height": 768,
+    "bytes": 204900
+  },
+  {
+    "file": "hair-suppleness-small.webp",
+    "width": 640,
+    "height": 320,
+    "bytes": 28108
+  },
+  {
+    "file": "beauty-portrait.webp",
+    "width": 1122,
+    "height": 1402,
+    "bytes": 277122
+  },
+  {
+    "file": "beauty-portrait-small.webp",
+    "width": 640,
+    "height": 800,
+    "bytes": 69016
+  },
+  {
+    "file": "formula-texture.webp",
+    "width": 1536,
+    "height": 921,
+    "bytes": 134368
+  },
+  {
+    "file": "formula-texture-small.webp",
+    "width": 640,
+    "height": 384,
+    "bytes": 25162
+  },
+  {
+    "file": "result-before.webp",
+    "width": 1536,
+    "height": 961,
+    "bytes": 99326
+  },
+  {
+    "file": "result-before-small.webp",
+    "width": 640,
+    "height": 400,
+    "bytes": 11670
+  },
+  {
+    "file": "result-after.webp",
+    "width": 1536,
+    "height": 961,
+    "bytes": 66422
+  },
+  {
+    "file": "result-after-small.webp",
+    "width": 640,
+    "height": 401,
+    "bytes": 8914
+  },
+  {
+    "file": "detail-shampoo.webp",
+    "width": 1448,
+    "height": 1086,
+    "bytes": 291084
+  },
+  {
+    "file": "detail-shampoo-small.webp",
+    "width": 640,
+    "height": 480,
+    "bytes": 49218
+  },
+  {
+    "file": "detail-mask.webp",
+    "width": 1448,
+    "height": 1086,
+    "bytes": 153074
+  },
+  {
+    "file": "detail-mask-small.webp",
+    "width": 640,
+    "height": 480,
+    "bytes": 33962
+  },
+  {
+    "file": "detail-serum.webp",
+    "width": 1448,
+    "height": 1086,
+    "bytes": 195138
+  },
+  {
+    "file": "detail-serum-small.webp",
+    "width": 640,
+    "height": 480,
+    "bytes": 29426
+  },
+  {
+    "file": "pack-complete.webp",
+    "width": 1536,
+    "height": 961,
+    "bytes": 209558
+  },
+  {
+    "file": "pack-complete-small.webp",
+    "width": 640,
+    "height": 400,
+    "bytes": 39728
+  }
+]

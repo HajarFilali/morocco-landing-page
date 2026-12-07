@@ -1,0 +1,102 @@
+[
+  {
+    "key": "mielle-botanical",
+    "refs": [
+      "new-products/mielle/public/images/mielle-bottle-v2.png",
+      "new-products/mielle/public/images/applicator.webp",
+      "new-products/references/mielle-original.jpeg"
+    ],
+    "prompt": "Luxury photoreal haircare campaign banner, landscape 3:2. Reference1 actual Mielle 59ml bottle preserve shape green red label; reference2 transparent oil applicator comb preserve geometry; reference3 packaging reference if supplied. Bottle and transparent comb hero arrangement on pale green limestone podium, rosemary sprigs, fresh peppermint leaves, small golden oil droplet on glass dish. Elegant dark emerald botanical backdrop, warm Moroccan courtyard sunlight and subtle limewashed arch shadow, premium Casablanca beauty campaign. Products centered all visible with ample breathing room, botanicals frame edges, no writing added, no badges, no invented carton, no people. Crisp readable main MIELLE label, believable size comb relative bottle. Ingredient storytelling only rosemary mint, editorial advertising.",
+    "tool": "built-in image_gen",
+    "source": "C:\\Users\\Brandshift 01\\.codex\\generated_images\\01a23c15-f976-7813-a0dd-870844a37004\\exec-e2953e63-6b84-47ef-91bc-78ff80d99f69.png",
+    "destination": "new-products/mielle/public/images/mielle-botanical",
+    "review": "Selected after visual inspection; models and formulation are illustrative, no documented client results."
+  },
+  {
+    "key": "serum-botanical",
+    "refs": [
+      "new-products/scalp-applicator/public/images/klerma-serum-v2.png",
+      "qa/received-products-20261204/WhatsApp Image 2026-12-04 at 16.59.30 (6).jpeg",
+      "new-products/scalp-applicator/public/images/applicator.webp"
+    ],
+    "prompt": "Luxury photoreal haircare campaign banner landscape 3:2. Reference1 actual KLERMA 100ml dark amber dropper bottle black navy gold label preserve exact silhouette branding; reference2 its actual carton preserve navy gold packaging proportions; reference3 transparent applicator comb. Beautiful product still life bottle foreground carton behind and clear comb to side, argan nuts with kernels and small rosemary lavender sprigs around brass golden oil dish. Deep midnight navy background with amber side lighting, textured charcoal stone pedestal, refined Moroccan apothecary luxury. All actual products fully visible, no extra packaging, no invented certificates, no extra writing or badge, no scientific claims. Sharp branding bottle carton, physically accurate reflections, art directed editorial.",
+    "tool": "built-in image_gen",
+    "source": "C:\\Users\\Brandshift 01\\.codex\\generated_images\\01a23c15-f976-7813-a0dd-870844a37004\\exec-71ac4dd3-a485-4d74-82f7-71def3767080.png",
+    "destination": "new-products/scalp-applicator/public/images/serum-botanical",
+    "review": "Selected after visual inspection; models and formulation are illustrative, no documented client results."
+  },
+  {
+    "key": "mielle-ritual",
+    "refs": [
+      "new-products/mielle/public/images/mielle-bottle-v2.png"
+    ],
+    "prompt": "Photoreal editorial Moroccan beauty campaign portrait 4:5. Adult Moroccan woman late twenties warm olive skin authentic natural dark wavy hair and realistic skin texture wearing ivory blouse in contemporary Casablanca home bathroom, subtle warm plaster and zellige accent. She parts hair with one hand and holds black rubber dropper above scalp with other hand applying a tiny amount of oil, safe natural gesture, dropper not touching scalp. Reference actual Mielle bottle sits on counter foreground right, exact green red label and amber bottle silhouette visible. Face three quarter view gentle confident expression natural makeup, hair shine realistic not exaggerated, premium magazine photography soft morning windowlight. No written text, no before/after, no testimonial, no medical symbolism, correct hands anatomy, torso fully clothed.",
+    "tool": "built-in image_gen",
+    "source": "C:\\Users\\Brandshift 01\\.codex\\generated_images\\01a23c15-f976-7813-a0dd-870844a37004\\exec-9e5417f8-ba16-4373-9535-42cbd0f1233f.png",
+    "destination": "new-products/mielle/public/images/mielle-ritual",
+    "review": "Selected after visual inspection; models and formulation are illustrative, no documented client results."
+  },
+  {
+    "key": "serum-ritual",
+    "refs": [
+      "new-products/scalp-applicator/public/images/klerma-serum-v2.png"
+    ],
+    "prompt": "Photoreal editorial Moroccan haircare portrait 4:5. Adult Moroccan woman early thirties medium olive complexion dark brown shoulder length loose curls wearing a navy modest blouse at elegant modern Rabat home vanity with subtle Moroccan plaster arch soft golden morning light. Demonstrate few drops of serum into open palm, holding black dropper ABOVE PALM no contact, hair lengths over shoulder, relaxed confident smile. Reference actual KLERMA 100ml amber dark bottle with navy gold label sits upright on vanity next to her clearly visible realistic shape label no redesign. Luxury warm oil highlights, natural skin and curl texture, anatomically correct hands, believable amount of product. No words added no before after no regrowth promises no doctor, no fictitious testimonial.",
+    "tool": "built-in image_gen",
+    "source": "C:\\Users\\Brandshift 01\\.codex\\generated_images\\01a23c15-f976-7813-a0dd-870844a37004\\exec-6ed37772-295a-4a72-9bd1-419399ead508.png",
+    "destination": "new-products/scalp-applicator/public/images/serum-ritual",
+    "review": "Selected after visual inspection; models and formulation are illustrative, no documented client results."
+  },
+  {
+    "key": "inecto-ritual",
+    "refs": [
+      "inecto/public/assets/product-photos/pack-boxed-silver.png"
+    ],
+    "prompt": "Photoreal luxury haircare editorial landscape 3:2 for Moroccan women. Adult Moroccan woman with realistic olive skin long dark wavy hair in bright contemporary upscale Casablanca bathroom, wearing cream linen blouse, gently smoothing a tiny amount of serum through her hair lengths with both hands, soft authentic smile. Reference exact three INECTO products arranged on limestone bathroom counter in foreground, shampoo white gold chrome pump, white gold mask jar, slender gold glass serum plus silver holographic cartons behind. Products physically accurate real size, preserve design labels, not giant. Warm daylight subtle Moroccan zellige accent background no tourist cliches. Natural hair gloss believable texture, no before after no claims no overlay lettering no watermark. Magazine campaign quality.",
+    "tool": "built-in image_gen",
+    "source": "C:\\Users\\Brandshift 01\\.codex\\generated_images\\01a23c15-f976-7813-a0dd-870844a37004\\exec-4a29e002-6557-4838-a85e-4f9f541216d9.png",
+    "destination": "inecto/public/assets/campaign/inecto-ritual",
+    "review": "Selected after visual inspection; models and formulation are illustrative, no documented client results."
+  },
+  {
+    "key": "protein-ritual",
+    "refs": [
+      "A Protein – Keratin & Collagen/public/images/klerma-translucent-v4.png"
+    ],
+    "prompt": "Photoreal luxury haircare campaign landscape 3:2. Modern refined Moroccan hair salon in Rabat with warm mineral plaster and subtle carved arch. Adult Moroccan female hair stylist wearing modest black salon tunic and gloves carefully brushing cosmetic cream onto section of long dark hair of adult Moroccan woman wearing salon cape seated three quarter profile. Hands brush and hair anatomically correct, safe professional gesture. Reference exact KLERMA PROTEINE 300ml slim translucent frosted bottle visible on counter foreground, olive green flared cap, milky contents blue triangle red KLERMA label preserved, do not widen bottle. Natural hair skin texture, aspirational elegant realistic image, professional soft daylight. No medical coats no before after no promised outcome no lettering added.",
+    "tool": "built-in image_gen",
+    "source": "C:\\Users\\Brandshift 01\\.codex\\generated_images\\01a23c15-f976-7813-a0dd-870844a37004\\exec-51b90562-45d2-4ae7-accc-d1e2ea273a00.png",
+    "destination": "A Protein – Keratin & Collagen/public/images/campaign/protein-ritual",
+    "review": "Selected after visual inspection; models and formulation are illustrative, no documented client results."
+  },
+  {
+    "key": "protein-formula",
+    "refs": [
+      "A Protein – Keratin & Collagen/public/images/klerma-translucent-v4.png"
+    ],
+    "prompt": "Photoreal premium haircare formula campaign landscape 3:2. Exact reference slim translucent KLERMA PROTEINE 300ml bottle olive green flared cap blue triangle red label, fully in frame upright on pale sage glass pedestal. Around it elegant ivory cosmetic cream ribbon and a glass spatula with small cream swatch and softly translucent glass spheres, clean sophisticated protein texture aesthetic. Warm offwhite and pale sage background, studio directional natural lighting elegant shadows. Minimal scientific-inspired cosmetic still life, NOT an actual factory or lab, no fabricated plant ingredients, no botanical claims, no formulas no diagrams no certificates no added writing. Preserve product proportions and translucency, texture not food.",
+    "tool": "built-in image_gen",
+    "source": "C:\\Users\\Brandshift 01\\.codex\\generated_images\\01a23c15-f976-7813-a0dd-870844a37004\\exec-5f1484f6-690b-4a90-8edc-ec106b43589a.png",
+    "destination": "A Protein – Keratin & Collagen/public/images/campaign/protein-formula",
+    "review": "Selected after visual inspection; models and formulation are illustrative, no documented client results."
+  },
+  {
+    "key": "serum-formulation",
+    "refs": [
+      "new-products/scalp-applicator/public/images/klerma-serum-v2.png"
+    ],
+    "prompt": "Photoreal premium cosmetic still life wide landscape 3:2. Reference exact KLERMA serum 100ml dark dropper bottle black gold label upright on warm ivory travertine. Cosmetic formulation CONCEPT scene: clean unbranded glass pipette holding golden oil droplet suspended above a small clear petri dish on left, rosemary lavender sprigs and argan kernels on right, glass beaker with amber oil in background, soft navy shadow and golden light. Refined lab-inspired natural-oils composition, no real manufacturing facility, no technician no lab coat no badge no scientific results no text overlay. Product label preserve and readable brand silhouette. Image speaks botanical oils plus precision formulation without inventing certifications.",
+    "tool": "built-in image_gen",
+    "source": "C:\\Users\\Brandshift 01\\.codex\\generated_images\\01a23c15-f976-7813-a0dd-870844a37004\\exec-f5edbbc8-4f77-4abe-85d4-fdf991cedd25.png",
+    "destination": "new-products/scalp-applicator/public/images/serum-formulation",
+    "review": "Selected after visual inspection; models and formulation are illustrative, no documented client results."
+  },
+  {
+    "key": "mielle-packaging",
+    "prompt": "Photoreal premium ecommerce packaging photograph landscape 3:2 on warm very pale green seamless background and stone podium. Reference1 actual Mielle 59ml amber bottle bright green red MIELLE label, reference2 actual retail green carton with pink MIELLE wordmark black woman silhouette rosemary leaf illustration and 59ml. Recreate both faithfully as a polished studio photo together, bottle in front slightly right, box behind left. Same packaging artwork do not redesign, exact believable dimensions bottle small dropper carton taller. Both fully visible centered, soft natural shadow, clean realistic details, readable main brand. Small rosemary sprig and two fresh mint leaves resting foreground for botanical association. No extra text, no badges, no invented certificates, no comb, no people. This is a reference-based retail photo not a new packaging concept.",
+    "tool": "built-in image_gen",
+    "source": "C:\\Users\\Brandshift 01\\.codex\\generated_images\\01a23c15-f976-7813-a0dd-870844a37004\\exec-057d7d9c-02a9-4d2b-96bd-ca5d211ee1e4.png",
+    "destination": "new-products/mielle/public/images/mielle-packaging",
+    "review": "Selected after visual inspection; models and formulation are illustrative, no documented client results."
+  }
+]

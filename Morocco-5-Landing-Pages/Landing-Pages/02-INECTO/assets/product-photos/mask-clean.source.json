@@ -1,0 +1,9 @@
+{
+  "tool": "Built-in ImageGen",
+  "prompt": "Create a clean premium ecommerce transparent PNG of ONLY the INECTO Hair Mask jar shown in these two identity references. Remove the advertising headline, golden backdrop, bubbles, display stand, cartons and all surrounding objects. Keep the exact white cylindrical jar and white round closed lid, gold-colored bottom band, black INECTO / PROTEÍNA ORGÂNICA logo, HAIR MASK, GOLDEN KERATIN & TOP PROTEIN text and distinctive 3rd marking. Preserve the real jar design and proportions; do not change it into a different brand or a gold-lidded jar. Improve sharpness and straight-on studio presentation, restore clean edges and legible existing typography without adding claims or new marketing text. Show the full closed jar upright, centered, complete top and base visible. Jar fills 80 percent of a square canvas with modest transparent margins. Genuinely transparent alpha background. No floor, shadow underneath, glow, pedestal, scenery, added text, sticker, watermark or white rectangle. Deliver high-resolution transparent PNG.",
+  "references": [
+    "C:/Users/Brandshift 01/Desktop/Maroua/New folder (2)/New folder/inecto/public/assets/product-photos/mask.webp",
+    "C:/Users/Brandshift 01/Desktop/Maroua/New folder (2)/New folder/inecto/design-references/originals/mask.jpg"
+  ],
+  "png": "mask-clean.png"
+}

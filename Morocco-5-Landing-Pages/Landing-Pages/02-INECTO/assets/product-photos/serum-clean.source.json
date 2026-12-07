@@ -1,0 +1,8 @@
+{
+  "tool": "Built-in ImageGen",
+  "prompt": "Create a sharp high-resolution transparent PNG of ONLY the actual INECTO Hair Serum bottle from this reference. Remove the cardboard box entirely. Preserve the tall reflective gold cap, cylindrical clear glass bottle containing pale golden serum, white/silver label fading toward the clear lower glass, black INECTO logo, GOLDEN KERATIN & TOP PROTEIN, distinctive 4th marking, HAIR SERUM / SMOOTH & MOISTURIZE and 100ml size as printed in the reference. Preserve product shape, proportions, colors and recognizable label design exactly, no invented benefits or ingredients. Remove pixelation and rough background edges, refine realistic glass and metallic highlights, straight-on and upright, the entire cap and bottle base visible. Center the bottle in a portrait canvas with 8 percent transparent padding. Genuine transparent alpha background with no white rectangle, box, floor, reflected bottle below, halo, props, promotional text or watermark. High-resolution premium ecommerce transparent PNG.",
+  "references": [
+    "C:/Users/Brandshift 01/Desktop/Maroua/New folder (2)/New folder/inecto/public/assets/product-photos/serum.webp"
+  ],
+  "png": "serum-clean.png"
+}

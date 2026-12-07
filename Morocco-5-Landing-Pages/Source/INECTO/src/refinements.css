@@ -1,0 +1,112 @@
+/* Readable scale, aligned cards and one clear WhatsApp order path. */
+:root{--copy:#5f534b;--gold:#987338}
+body{font-size:15px}
+a:focus-visible,button:focus-visible,summary:focus-visible{outline:2px solid #987338;outline-offset:5px}
+.announcement{font-size:10px;letter-spacing:1.3px;height:34px}
+.nav-wrap{max-width:1440px;height:88px;padding-inline:48px}
+nav{gap:34px;font-size:14px}
+.nav-order{font-size:13px;min-height:46px;padding:13px 25px;font-weight:600}
+.button{min-height:52px;font-size:12px;letter-spacing:.65px;padding:17px 25px;gap:15px}
+.eyebrow{font-size:11px;letter-spacing:2.4px;color:#826128}
+.hero{height:clamp(640px,46vw,780px);min-height:0;isolation:isolate;background:linear-gradient(115deg,#fbf1eb,#f4e4ee 52%,#eadfeb)}
+.hero:before{display:none}
+.hero-art{left:auto;right:0;top:0;bottom:0;width:82%;height:100%}
+.hero-art img{object-fit:contain;object-position:right center}
+.hero-wash{background:linear-gradient(90deg,#faf1ec 0%,#faf1ecf2 21%,#f8ecf0a6 36%,transparent 52%);pointer-events:none}
+.hero-content{width:50%;padding:48px 0 48px max(48px,calc((100vw - 1280px)/2));align-items:center;text-align:left}
+.hero-content>div{max-width:490px;width:100%}
+.hero h1{font-size:clamp(58px,4.6vw,78px);line-height:1.01;letter-spacing:-2px;margin:24px 0}
+.hero-sub{font-size:26px;line-height:1.35;max-width:390px}
+.hero-description{font-size:15px;line-height:1.8;max-width:355px;margin-top:17px;color:var(--copy)}
+.hero-actions{margin-top:28px;gap:25px;flex-wrap:wrap}
+.hero-actions .text-link{font-size:13px;min-height:46px;gap:12px}
+.hero-note{font-size:9px;letter-spacing:.7px;gap:10px;margin-top:31px;color:#75634c}
+.hero-caption{font-size:9px;letter-spacing:1.8px;bottom:20px}
+.routine-strip{max-width:1440px;margin:auto;grid-template-columns:.9fr repeat(3,1fr);gap:30px;padding:30px 48px}
+.routine-strip h2{font-size:25px;line-height:1.15}
+.routine-strip h3{font-size:22px;line-height:1.25}
+.routine-strip p{font-size:12px;line-height:1.5;color:var(--copy);margin-top:5px}
+.step-num{font-size:17px}
+.section{max-width:1360px;padding:72px 40px}
+.section-heading{margin-bottom:35px}
+.section-heading h2{font-size:44px;line-height:1.16;margin-top:12px;letter-spacing:-1px}
+.section-heading h2:before,.section-heading h2:after{width:48px;margin-inline:23px}
+.product-grid{gap:25px;align-items:stretch}
+.product-grid>div{display:flex;min-width:0}
+.product-card{display:flex;flex-direction:column;width:100%;max-width:none;border-radius:18px;border:1px solid #e5d9d1;background:#fffaf6;box-shadow:0 5px 18px #70553c07}
+.product-image{background:#f2e6e6}
+.product-image .art{aspect-ratio:4/3!important}
+.product-image .art img{object-fit:cover}
+.product-number{top:16px;left:16px;width:35px;height:35px;border-radius:50%;border:1px solid #ddc7a3;background:#fffaf3e6;display:grid;place-items:center;font-size:11px;font-weight:600;letter-spacing:0;color:#7a5a29}
+.product-copy{padding:27px 26px 24px;display:flex;flex:1;flex-direction:column}
+.product-title{display:flex;justify-content:space-between;align-items:baseline;gap:12px;flex-wrap:wrap}
+.product-title h3{font-size:25px;line-height:1.2;letter-spacing:-.45px}
+.product-title em{font-size:23px;line-height:1.2;color:#896934}
+.short-rule{margin:17px 0;width:54px;background:#c9a96c}
+.product-copy p{font-size:14px;line-height:1.8;color:var(--copy);min-height:76px;max-width:none;margin-bottom:23px}
+.product-copy>a{display:flex;align-items:center;justify-content:flex-start;gap:10px;min-height:46px;margin-top:auto;padding-top:16px;border-top:1px solid #e9ded3;font-size:12px;font-weight:600;line-height:1.5;color:#62491f}
+.product-copy>a>svg:last-child{margin-left:auto}
+.product-copy>a:hover{color:#272427}
+.benefits{padding-top:12px;padding-bottom:52px}
+.benefit-grid{gap:22px;align-items:stretch}
+.benefit-grid>div{display:flex;min-width:0}
+.benefit-grid article{width:100%;display:flex;flex-direction:column;align-items:center;padding-bottom:27px;border-radius:16px;background:linear-gradient(145deg,#fffaf6,#f1e7e3);box-shadow:0 4px 14px #7f625307}
+.benefit-grid article>.art{width:100%;margin:0 0 0;aspect-ratio:1.9!important}
+.benefit-icon{width:44px;height:44px;display:grid;place-items:center;border-radius:50%;border:1px solid #d5bb8f;background:#fffaf2;color:#927039;margin:19px auto 13px}
+.benefit-icon svg{margin:0;color:inherit;display:block}
+.benefit-grid h3{font-size:25px;line-height:1.2;margin:0 15px}
+.benefit-grid p{font-size:13px;line-height:1.75;max-width:220px;margin:10px 20px 0;padding:0;color:var(--copy)}
+.gallery{padding-top:28px;padding-bottom:58px}
+.gallery-grid{gap:25px}
+.gallery-item{display:block;overflow:hidden;min-width:0;border:1px solid #e8dcd3;border-radius:16px;background:#fffaf6;transition:transform .25s,box-shadow .25s}
+.gallery-item:hover{transform:translateY(-4px);box-shadow:0 12px 24px #80604415}
+.gallery-item .art{border-radius:0;aspect-ratio:4/3!important}
+.gallery-item>span{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:18px 20px;min-height:58px;font-size:13px;letter-spacing:.45px;color:#5f4b2c}
+.gallery-item>span>span{padding:0;font-size:inherit;letter-spacing:inherit;display:block}
+.order-section{padding-top:12px;padding-bottom:48px}
+.order-panel{grid-template-columns:1.05fr 1fr;border-radius:22px;padding:20px;background:linear-gradient(120deg,#fbf3ed,#f1e7ee);box-shadow:0 12px 35px #82634f08;align-items:center;gap:18px}
+.order-visual{padding:0;align-self:stretch;display:flex;flex-direction:column;justify-content:center}
+.order-visual .art{border-radius:14px;aspect-ratio:8/5!important;box-shadow:none}
+.order-caption{padding:24px 13px 13px}
+.order-caption h3{font-size:27px;line-height:1.35;margin:9px 0}
+.order-caption p{font-size:13px;line-height:1.7;color:var(--copy)}
+.whatsapp-order{padding:35px 32px;gap:22px;align-self:center}
+.whatsapp-order h2{font-size:45px;line-height:1.08;margin-top:0;margin-bottom:0;letter-spacing:-1px}
+.whatsapp-order>p{font-size:15px;max-width:360px;line-height:1.8;color:var(--copy)}
+.whatsapp-contact{display:flex;flex-direction:column;gap:18px;align-items:flex-start;width:100%}
+.whatsapp-button{min-height:54px;font-size:12px;gap:13px;padding:17px 22px;margin:0}
+.whatsapp-number{font-size:19px;letter-spacing:1.5px;min-height:40px;display:flex;align-items:center;padding-bottom:5px}
+.whatsapp-order .whatsapp-note{font-size:12px;line-height:1.8;max-width:355px;color:#746253}
+.faq{max-width:940px;padding-top:22px;padding-bottom:64px}
+.faq .section-heading h2{font-size:40px}
+.faq summary{font-size:15px;line-height:1.5;padding:21px 4px;min-height:62px}
+.faq details p{font-size:14px;line-height:1.85;padding-bottom:22px}
+.footer-main p{font-size:12px}.footer-main>div{font-size:12px;gap:24px}.footer-main>a:last-child{font-size:13px}.footer-bottom{font-size:11px;line-height:1.7}
+@media(max-width:1100px) and (min-width:761px){
+.announcement{font-size:8px}.announcement span:nth-child(2):before,.announcement span:nth-child(2):after{width:20px;margin-inline:12px}
+.nav-wrap{padding-inline:32px}.hero-content{padding-left:38px;width:49%}.hero h1{font-size:59px}.hero-sub{font-size:23px}.hero-description{font-size:14px;max-width:310px}.hero-actions{gap:15px}.hero-note{font-size:8px;gap:7px}.hero .button{font-size:11px;padding:16px 18px}.hero-art{width:86%}
+.routine-strip{padding:28px 32px;gap:20px}.routine-strip>a{gap:10px}.routine-strip h2{font-size:22px}.routine-strip h3{font-size:20px}.routine-strip p{font-size:11px}.routine-strip>a>svg{display:none}
+.section{padding-inline:32px}.product-grid,.gallery-grid{gap:18px}.product-copy{padding:23px 20px}.product-title{display:block}.product-title em{display:block;margin-top:7px}.product-copy p{min-height:110px}.product-title h3{font-size:23px}.product-copy>a{font-size:11px;gap:7px}
+.benefit-grid{gap:15px}.benefit-grid h3{font-size:23px}.benefit-grid p{font-size:12px;margin-inline:15px}.whatsapp-order{padding:26px 20px}.whatsapp-order h2{font-size:37px}.whatsapp-button{font-size:11px;padding-inline:16px}.footer-main>div{gap:15px}
+}
+@media(max-width:760px){
+html{scroll-padding-top:82px}
+.announcement{height:29px;font-size:8px;letter-spacing:1px;padding-inline:16px}
+.nav-wrap{height:74px;padding-inline:22px;gap:12px}.logo{font-size:31px}.logo span{font-size:7px;letter-spacing:3px}.nav-order{font-size:11px;min-height:42px;padding:11px 17px;gap:10px}.menu{padding:8px;min-height:44px;min-width:40px}nav{top:74px;padding:18px 25px}nav a{font-size:15px;min-height:48px}
+.hero{height:860px;min-height:0;display:block}.hero-art{inset:0;width:100%;height:100%}.hero-art img{object-fit:cover;object-position:center bottom}.hero-wash{background:linear-gradient(180deg,#fcf5eff7 0%,#f8edf0dc 33%,#f3e6ed55 46%,transparent 59%)}
+.hero-content{width:100%;padding:35px 23px 0;align-items:flex-start;justify-content:center;text-align:center}.hero-content>div{max-width:450px}.hero-content .eyebrow{font-size:9px;letter-spacing:1.8px}.hero h1{font-size:clamp(45px,11vw,60px);line-height:1.02;letter-spacing:-1.5px;margin:19px 0}.hero h1 br:first-of-type{display:block}.gold-rule{margin:0 auto 17px}.hero-sub{font-size:22px;line-height:1.3;max-width:none}.hero-description{font-size:13px;line-height:1.75;max-width:315px;margin:13px auto 0}.hero-actions{justify-content:center;gap:14px;margin-top:20px}.hero-actions .button{font-size:11px;padding:15px 20px;min-height:48px;gap:10px}.hero-actions .text-link{font-size:12px;min-height:42px}.hero-note{font-size:8px;gap:8px;letter-spacing:.4px;margin-top:20px}.hero-note i{width:11px}.hero-caption{font-size:7px;right:5%;bottom:14px;letter-spacing:1.1px}
+.routine-strip{grid-template-columns:repeat(3,minmax(0,1fr));padding:25px 20px;gap:14px;max-width:none}.routine-strip h2{font-size:25px;line-height:1.15;margin-bottom:9px}.routine-strip>a{gap:9px;flex-direction:column;align-items:center;text-align:center}.icon-circle{width:46px;height:46px}.routine-strip h3{font-size:19px}.routine-strip p{font-size:10px;line-height:1.5;margin-top:5px}.step-num{font-size:15px}
+.section{padding:48px 22px}.section-heading{margin-bottom:27px}.section-heading .eyebrow{font-size:9px;letter-spacing:1.8px}.section-heading h2{font-size:34px;max-width:360px;line-height:1.13;margin-top:11px;letter-spacing:-.8px}.section-heading h2:before,.section-heading h2:after{display:none}
+.product-grid{gap:22px;grid-template-columns:minmax(0,1fr)}.product-grid>div{width:100%;max-width:480px;margin-inline:auto}.product-card{max-width:none;margin:0;border-radius:17px}.product-copy{padding:24px 24px 18px}.product-title{display:flex;flex-wrap:wrap;gap:10px}.product-title h3{font-size:27px}.product-title em{font-size:24px}.product-copy p{font-size:14px;line-height:1.8;min-height:0;margin-bottom:20px}.product-copy>a{font-size:12px;min-height:48px;padding-top:15px}.product-number{width:33px;height:33px}
+.benefits{padding-top:8px;padding-bottom:35px}.benefit-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:15px}.benefit-grid article{padding-bottom:23px;border-radius:14px}.benefit-grid article>.art{aspect-ratio:1.5!important}.benefit-icon{width:39px;height:39px;margin:16px auto 11px}.benefit-icon svg{width:21px}.benefit-grid h3{font-size:23px;margin-inline:8px}.benefit-grid p{font-size:12px;line-height:1.65;margin:9px 12px 0;max-width:none}
+.gallery{padding-top:18px;padding-bottom:38px}.gallery-grid{grid-template-columns:1fr;gap:20px}.gallery-item{max-width:480px;margin-inline:auto;width:100%;border-radius:15px}.gallery-item>span{padding:16px 19px;min-height:56px;font-size:13px}.gallery-item>span>span{padding:0}
+.order-section{padding-top:10px;padding-bottom:38px}.order-panel{grid-template-columns:minmax(0,1fr);padding:13px;gap:0;border-radius:20px}.order-visual{padding:0}.order-visual .art{border-radius:12px}.order-caption{padding:23px 12px 15px}.order-caption .eyebrow{font-size:9px}.order-caption h3{font-size:25px;line-height:1.35}.order-caption p{font-size:12px}.whatsapp-order{padding:24px 13px 23px;gap:19px;border-top:1px solid #decec3;margin-top:6px;width:100%}.whatsapp-order .eyebrow{font-size:9px}.whatsapp-order h2{font-size:37px;line-height:1.1;letter-spacing:-.8px}.whatsapp-order>p{font-size:14px;line-height:1.8;max-width:none}.whatsapp-contact{align-items:center;gap:16px}.whatsapp-button{width:100%;min-height:53px;font-size:11px;padding:16px 12px;gap:10px}.whatsapp-number{font-size:19px;min-height:40px}.whatsapp-order .whatsapp-note{font-size:12px;line-height:1.75;max-width:none;text-align:center}
+.faq{padding-top:16px;padding-bottom:45px}.faq .section-heading h2{font-size:33px}.faq summary{font-size:14px;padding:18px 0;min-height:60px}.faq details p{font-size:13px;line-height:1.8;padding-right:10px}
+.footer-main p{font-size:11px;max-width:155px}.footer-main>div{font-size:12px;gap:20px}.footer-main>div a{min-height:38px;display:flex;align-items:center}.footer-main>a:last-child{font-size:13px;min-height:42px}.footer-bottom{font-size:10px;gap:17px}
+.mobile-order{font-size:12px;letter-spacing:.35px;left:20px;right:20px;bottom:max(13px,env(safe-area-inset-bottom));min-height:54px;padding:16px 21px}footer{padding-bottom:110px}
+}
+@media(max-width:360px){
+.nav-wrap{padding-inline:16px;gap:8px}.logo{font-size:28px}.nav-order{padding-inline:12px;font-size:10px}.menu{min-width:34px;padding:6px}
+.hero{height:835px}.hero-content{padding-inline:18px}.hero h1{font-size:44px}.hero-sub{font-size:21px}.hero-actions{gap:7px}.hero-actions .button{font-size:10px;padding-inline:15px}.hero-actions .text-link{font-size:11px}.hero-note{font-size:7px;gap:6px}.hero-description{font-size:12px}
+.section{padding-inline:16px}.product-copy{padding-inline:21px}.product-title h3{font-size:24px}.product-title em{font-size:22px}.benefit-grid{gap:11px}.benefit-grid h3{font-size:21px}.benefit-grid p{font-size:11px}.whatsapp-order h2{font-size:32px}.whatsapp-button{font-size:10px;gap:8px}.mobile-order{left:16px;right:16px;font-size:11px;padding-inline:17px}
+}

@@ -1,0 +1,131 @@
+@import "tailwindcss";
+
+@font-face {
+  font-family: "Noto Sans Arabic Local";
+  src: url("/fonts/NotoSansArabic.ttf") format("truetype");
+  font-weight: 100 900;
+  font-style: normal;
+  font-display: swap;
+}
+
+@layer base {
+  :root {
+    --v-bg: #fcf9f4;
+    --v-cream: #f8f0df;
+    --v-tint: #faf3e3;
+    --v-accent: #9e7022;
+    --v-deep: #5a3f14;
+    --v-ink: #241d15;
+    --v-muted: #6e6254;
+    --v-line: #eadcc0;
+  }
+
+  html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 88px;
+    background-color: var(--v-bg);
+    color: var(--v-ink);
+    overflow-x: clip;
+    scrollbar-width: none;
+    -ms-overflow-style: none;
+  }
+
+  body {
+    font-family: "DM Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    background-color: var(--v-bg);
+    color: var(--v-ink);
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    overflow-x: clip;
+    scrollbar-width: none;
+    -ms-overflow-style: none;
+  }
+
+  html[dir="rtl"] body {
+    font-family: "Noto Sans Arabic Local", "DM Sans", system-ui, sans-serif;
+  }
+
+  html::-webkit-scrollbar,
+  body::-webkit-scrollbar,
+  *::-webkit-scrollbar {
+    display: none;
+    width: 0;
+    height: 0;
+  }
+
+  * {
+    scrollbar-width: none;
+    -ms-overflow-style: none;
+  }
+}
+
+.font-serif-luxury {
+  font-family: "Playfair Display", Georgia, Cambria, "Times New Roman", serif;
+}
+
+html[dir="rtl"] .font-serif-luxury {
+  font-family: "Noto Sans Arabic Local", "Playfair Display", serif;
+}
+
+.glass-panel {
+  background: rgba(252, 249, 244, 0.92);
+  -webkit-backdrop-filter: blur(16px);
+  backdrop-filter: blur(16px);
+}
+
+.btn-vinillia {
+  color: #ffffff;
+  background: linear-gradient(135deg, #5a3f14 0%, #9e7022 100%);
+  box-shadow: 0 12px 28px -10px rgba(90, 63, 20, 0.42);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.btn-vinillia:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 18px 36px -12px rgba(90, 63, 20, 0.52);
+}
+
+.shadow-float {
+  box-shadow: 0 20px 60px -30px rgba(36, 29, 21, 0.25);
+}
+
+details summary::-webkit-details-marker {
+  display: none;
+}
+
+@keyframes top-marquee {
+  0% {
+    transform: translateX(0%);
+  }
+  100% {
+    transform: translateX(-50%);
+  }
+}
+
+@keyframes top-marquee-rtl {
+  0% {
+    transform: translateX(0%);
+  }
+  100% {
+    transform: translateX(50%);
+  }
+}
+
+.animate-top-marquee {
+  display: flex;
+  width: max-content;
+  animation: top-marquee 32s linear infinite;
+}
+
+html[dir="rtl"] .animate-top-marquee {
+  animation-name: top-marquee-rtl;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  .animate-top-marquee {
+    animation: none;
+  }
+}

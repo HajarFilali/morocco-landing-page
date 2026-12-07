@@ -1,0 +1,9 @@
+{
+  "tool": "Built-in ImageGen",
+  "prompt": "Edit the reference A PROTEIN 300 ml bottle and matching box into a clean high-resolution ecommerce PNG cutout. Both references depict the SAME product and are identity references. Keep the actual bottle's proportions, flared olive-gold cap, white translucent bottle, silver label with large A, black PROTEIN title, small red Collagen/Keratin text, and the matching silver-and-black box with red script accents. Preserve exact packaging and all readable wording and 300 ml size; do not redesign, simplify, change brand or invent claims. Place upright bottle on the left and its box immediately behind/right, complete and uncropped. Improve lighting, clarity, label legibility, material finish and cutout edges. Neutral soft studio reflections, premium but realistic. Genuine transparent alpha background. Absolutely no white rectangle, scenery, satin, marble, pedestal, floor, cast shadow, glow, extra props, promotional copy or watermark. Tight portrait composition with about 8 percent transparent padding; both objects fully visible. Output a polished transparent PNG.",
+  "references": [
+    "C:/Users/Brandshift 01/Desktop/Maroua/New folder (2)/New folder/A Protein – Keratin & Collagen/public/images/product_bottle_box_transparent.png",
+    "C:/Users/Brandshift 01/Desktop/Maroua/New folder (2)/New folder/A Protein – Keratin & Collagen/public/images/product_authentic_combo.jpg"
+  ],
+  "png": "a-protein-clean.png"
+}

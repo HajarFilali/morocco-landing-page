@@ -1,0 +1,35 @@
+{
+  "tool": "Built-in ImageGen",
+  "assets": [
+    {
+      "id": "shampoo",
+      "refs": [
+        "C:/Users/Brandshift 01/Desktop/Maroua/New folder (2)/New folder/inecto/public/assets/product-photos/shampoo.webp",
+        "C:/Users/Brandshift 01/Desktop/Maroua/New folder (2)/New folder/inecto/public/assets/product-photos/shampoo-clean.png"
+      ],
+      "prompt": "Create a clean photorealistic ecommerce studio photo of the exact INECTO shampoo bottle AND its matching carton shown in the references. First reference is the boxed product identity; second is the same bottle without packaging. Preserve the tall white bottle, gold shoulder collar, silver pump, INECTO logo, 1st / SHAMPOO, GOLDEN KERATIN & TOP PROTEIN. Bottle in front right, gold/holographic tall carton behind left; both complete and uncropped. Keep actual package design and original readable label; do not invent a new design or new claims. Straight upright product, subtle neutral studio reflections, crisp real details. Remove existing background and reflection. Perfectly even opaque white background, no transparency, no props, no promotional text, no scenery, no pedestal, no watermark. Square composition, objects together centered with 8 percent whitespace margin.",
+      "output": "C:\\Users\\Brandshift 01\\.codex\\generated_images\\01a23c15-f976-7813-a0dd-870844a37004\\exec-83815c88-ced3-4c3f-9ca8-f8f27edc2042.png",
+      "saved": "shampoo-boxed.png"
+    },
+    {
+      "id": "mask",
+      "refs": [
+        "C:/Users/Brandshift 01/Desktop/Maroua/New folder (2)/New folder/inecto/public/assets/product-photos/mask-clean.png",
+        "C:/Users/Brandshift 01/Desktop/Maroua/New folder (2)/New folder/inecto/public/assets/product-photos/pack.jpg"
+      ],
+      "prompt": "Create a clean photorealistic ecommerce studio photo of the exact INECTO HAIR MASK jar AND its matching carton. First reference is the jar identity: a wide white tub with white lid, gold lower band, black INECTO logo, HAIR MASK and 3 marking, GOLDEN KERATIN & TOP PROTEIN. Second reference shows its actual silver-holographic short wide carton as the CENTER box in a three-box lineup. Isolate only the mask jar and that center carton, do not include shampoo or serum. Jar front-right, matching short wide silver carton behind-left. Preserve exact package identity, proportions, colors and original readable label, no new claims or redesigned branding. Both complete and uncropped on a perfectly even opaque white background, no transparency, no props, no scenery, no pedestal, no text overlay, no watermark. Square composition with 8 percent whitespace margin. Crisp refined neutral ecommerce lighting.",
+      "output": "C:\\Users\\Brandshift 01\\.codex\\generated_images\\01a23c15-f976-7813-a0dd-870844a37004\\exec-1a73e85c-aadc-46df-a66d-5a9a285d14bf.png",
+      "saved": "mask-boxed.png"
+    },
+    {
+      "id": "serum",
+      "refs": [
+        "C:/Users/Brandshift 01/Desktop/Maroua/New folder (2)/New folder/inecto/public/assets/product-photos/serum.webp",
+        "C:/Users/Brandshift 01/Desktop/Maroua/New folder (2)/New folder/inecto/public/assets/product-photos/serum-clean.png"
+      ],
+      "prompt": "Create a clean photorealistic ecommerce studio photo of the exact INECTO HAIR SERUM bottle AND its matching gold carton shown in the references. The first reference shows the boxed product; the second is the matching clean bottle. Preserve the slim sculpted transparent/white serum bottle, metallic gold flared tall cap, gold upper label, INECTO logo, HAIR SERUM, 4th marking, GOLDEN KERATIN & TOP PROTEIN. Bottle front-right, matching tall slim gold carton behind-left. Preserve the real label design and original wording; do not add new claims or redesign packaging. Remove the seller watermark and old background. Both objects upright, complete and uncropped, crisp neutral studio light, perfectly even opaque WHITE background, no transparency, no props, floor reflection, extra promotional text or watermarks. Square composition with 8 percent whitespace margin.",
+      "output": "C:\\Users\\Brandshift 01\\.codex\\generated_images\\01a23c15-f976-7813-a0dd-870844a37004\\exec-6296a55d-27ae-4599-bcec-be3a155a7cb2.png",
+      "saved": "serum-boxed.png"
+    }
+  ]
+}

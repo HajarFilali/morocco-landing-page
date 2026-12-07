@@ -1,0 +1,63 @@
+.inecto-gallery{width:100%;min-width:0;color:var(--color-ink)}
+.inecto-photo-open{position:relative;display:flex;align-items:center;justify-content:center;width:100%;height:350px;padding:22px;background:var(--market-surface);color:var(--color-ink);border:0;cursor:zoom-in;border-radius:8px}
+.inecto-photo-open:focus-visible,.inecto-photo-switch button:focus-visible{outline:3px solid var(--color-focus);outline-offset:3px}
+.inecto-single-photo{display:block;width:100%;height:100%;object-fit:contain;mix-blend-mode:multiply;min-width:0}
+.inecto-pack-boxed-photo{display:block;width:100%;height:100%;object-fit:contain;mix-blend-mode:multiply;min-width:0}
+.inecto-pack-photo{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr) minmax(0,.72fr);gap:8px;align-items:end;width:100%;height:100%;direction:ltr}
+.inecto-pack-photo>img{width:100%;height:100%;object-fit:contain;object-position:center bottom;min-width:0;mix-blend-mode:multiply}
+.inecto-pack-photo>img.mask{height:60%}.inecto-pack-photo>img.serum{height:74%}
+.inecto-pack-photo.is-boxed{grid-template-columns:repeat(3,minmax(0,1fr));align-items:end;gap:0}
+.inecto-pack-photo.is-boxed>img.mask{height:76%}.inecto-pack-photo.is-boxed>img.serum{height:83%}
+.inecto-photo-switch{display:flex;align-items:stretch;justify-content:center;gap:6px;padding:10px 0;flex-wrap:wrap}
+.inecto-photo-switch button{display:flex;align-items:center;justify-content:center;min-height:44px;padding:9px 12px;border:1px solid var(--market-border);border-radius:5px;background:var(--color-paper);color:var(--color-ink);font:500 13px/1.5 var(--market-body);cursor:pointer;white-space:nowrap}
+.inecto-photo-switch button[aria-pressed=true]{background:var(--market-action);color:var(--market-action-ink);border-color:var(--market-action)}
+.inecto-photo-switch button:hover{border-color:var(--color-ink)}
+.inecto-zoom-cue{position:absolute;inset-inline-end:12px;bottom:10px;display:inline-flex;align-items:center;gap:6px;font:500 11px/1.5 var(--market-body);padding:5px 8px;border-radius:4px;background:var(--color-paper);color:var(--market-muted)}
+main .inecto-photo-caption{font:400 12px/1.7 var(--market-body)!important;color:var(--market-muted);margin:0;text-align:center;letter-spacing:0}
+.market-hero-visual:has(.inecto-gallery){display:flex;align-items:center;justify-content:center;min-height:590px;height:auto;padding:28px 28px 72px;background:var(--color-paper)}
+.market-hero-visual .inecto-photo-open{height:400px;padding:20px 10px 30px}
+.market-hero-visual .inecto-photo-switch{margin-top:12px}
+.market-hero-visual .inecto-photo-caption{max-width:100%;padding-inline:8px}
+.inecto-price-summary{display:flex;flex-direction:column;gap:8px;margin:20px 0 8px}
+.inecto-catalog-price{display:flex;align-items:baseline;flex-wrap:wrap;gap:8px 12px;margin:18px 0}
+.inecto-catalog-price bdi{font:650 25px/1.4 var(--market-body);color:var(--color-ink)}
+.inecto-catalog-price span{font:400 13px/1.7 var(--market-body);color:var(--market-muted)}
+.inecto-item-price{font:500 14px/1.8 var(--market-body);color:var(--market-muted)}
+.inecto-item-price bdi{font-weight:650;color:var(--color-ink)}
+.product-card .inecto-gallery{padding:12px 12px 0}
+.product-grid .product-card{display:flex;flex-direction:column;align-items:stretch;min-width:0}
+.product-grid .product-card .product-copy{width:auto;min-width:0;padding:24px}
+body main .inecto-gallery .inecto-photo-caption{font-size:12px!important;line-height:1.7!important}
+#accueil .inecto-photo-caption,#le-pack .inecto-photo-caption{font:400 12px/1.7 var(--market-body)!important;margin:0;text-align:center}
+.product-card .inecto-photo-open{height:330px;padding:20px 12px 30px}
+.product-card .product-copy{padding-top:22px}
+.product-card .product-copy .inecto-item-order{display:inline-flex;align-items:center;justify-content:center;gap:8px;width:100%;min-height:48px;margin-top:14px;padding:12px 14px;border:1px solid var(--market-action);border-radius:6px;background:var(--market-action);color:var(--market-action-ink);font:600 14px/1.6 var(--market-body);letter-spacing:0;text-transform:none}
+.product-card .product-copy .inecto-catalog-price{margin:14px 0 8px}
+.inecto-pack-heading-note{font-size:14px!important;margin-top:18px!important;max-width:65ch;color:var(--market-muted)}
+body dialog.inecto-photo-dialog{position:fixed;inset:0;display:none;margin:auto;width:min(1100px,calc(100% - 24px));max-width:none;max-height:calc(100dvh - 24px);padding:22px;border:1px solid var(--market-border);border-radius:12px;background:var(--color-paper);color:var(--color-ink);overflow:auto}
+body dialog.inecto-photo-dialog[open]{display:block}
+body dialog.inecto-photo-dialog::backdrop{background:#17211bcc;backdrop-filter:blur(4px)}
+.inecto-photo-dialog-head{display:flex;align-items:center;justify-content:space-between;gap:18px;font:500 17px/1.7 var(--market-body)}
+body dialog.inecto-photo-dialog .inecto-photo-dialog-head button{position:static;inset:auto;display:grid;place-items:center;flex-shrink:0;width:44px;height:44px;padding:8px;border:1px solid var(--market-border);border-radius:50%;background:transparent;color:var(--color-ink)}
+.inecto-photo-dialog-image{height:min(62dvh,650px);padding:24px;background:var(--market-surface);margin:18px 0}
+body dialog.inecto-photo-dialog>p{font:400 12px/1.8 var(--market-body);text-align:center;color:var(--market-muted);margin:12px 0 0}
+.checkout-product-visual .inecto-pack-photo{height:300px}
+.checkout-product-visual .inecto-single-photo{height:300px}
+.checkout-review-product .inecto-pack-photo{width:90px;height:72px;flex-shrink:0;gap:2px}
+.checkout-review-product>.inecto-pack-photo{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr) minmax(0,.72fr);align-items:end}
+.checkout-review-product .inecto-pack-photo>img{width:100%;height:100%;object-fit:contain}
+.checkout-variants{border:0;padding:0;margin:0;min-width:0}
+.checkout-variants legend{padding:0;margin-bottom:12px;font:600 14px/1.7 var(--market-body)}
+.checkout-variants>div{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+.checkout-variant{display:flex!important;flex-direction:column;justify-content:center;gap:7px;min-width:0;min-height:92px;padding:14px 12px!important;border:1px solid var(--market-border);border-radius:7px;position:relative;cursor:pointer;color:var(--color-ink);font:500 13px/1.8 var(--market-body)!important}
+.checkout-variant strong{font-size:14px;font-weight:650}
+.checkout-variant input{position:absolute;opacity:0;inset:0;width:100%;height:100%;min-height:0;margin:0;cursor:pointer}
+.checkout-variant:focus-within{outline:3px solid var(--color-focus);outline-offset:3px}
+.checkout-variant.selected{border-color:var(--market-action);background:var(--market-action);color:var(--market-action-ink)}
+.checkout-variant.selected :is(span,strong,bdi){color:var(--market-action-ink)!important}
+.checkout-variant .variant-note{font-size:11px;line-height:1.65;font-weight:400}
+.checkout-selected-meta{font:400 12px/1.8 var(--market-body)!important;color:var(--market-muted);margin:-10px 0 0}
+[dir=rtl] :is(.inecto-photo-caption,.inecto-catalog-price,.inecto-zoom-cue,.inecto-photo-dialog-head,.checkout-variants){font-family:var(--market-arabic)!important;letter-spacing:0}
+@media(max-width:1000px){.product-grid{gap:16px}.product-card .inecto-photo-open{height:280px}.product-card .inecto-photo-switch button{padding-inline:8px;font-size:12px}}
+@media(max-width:760px){.market-hero-visual:has(.inecto-gallery){min-height:420px;height:auto;padding:18px 16px 65px}.market-hero-visual .inecto-photo-open{height:260px;padding:10px 0 28px}.market-hero-visual .inecto-photo-switch{margin-top:2px}.inecto-photo-switch button{font-size:12px;padding-inline:12px}.inecto-photo-caption{font-size:11px!important}.product-card .inecto-gallery{padding:14px 14px 0}.product-card .inecto-photo-open{height:320px;padding:20px 18px 30px}.product-card .inecto-photo-switch button{font-size:13px;padding-inline:12px}.inecto-catalog-price bdi{font-size:25px}.inecto-pack-photo{gap:4px}.checkout-product-visual .inecto-pack-photo,.checkout-product-visual .inecto-single-photo{height:170px}.checkout-variants>div{gap:8px}.checkout-variant{padding:12px 10px!important;font-size:12px!important}.checkout-variant strong{font-size:14px}.inecto-photo-dialog-image{height:52dvh;padding:12px 4px}body dialog.inecto-photo-dialog{padding:16px}.inecto-photo-dialog-head{font-size:14px}.inecto-photo-dialog .inecto-photo-switch button{font-size:12px}.inecto-item-price{font-size:13px}}
+@media(max-width:360px){.market-hero-visual .inecto-photo-open{height:235px}.product-card .inecto-photo-open{height:275px}.checkout-variants>div{grid-template-columns:minmax(0,1fr)}.checkout-variant{min-height:74px;flex-direction:row;align-items:center;justify-content:space-between;gap:14px}.checkout-variant .variant-note{display:none}}

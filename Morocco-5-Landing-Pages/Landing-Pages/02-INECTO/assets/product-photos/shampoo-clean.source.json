@@ -1,0 +1,8 @@
+{
+  "tool": "Built-in ImageGen",
+  "prompt": "Produce a clean high-resolution transparent PNG of ONLY the actual INECTO shampoo bottle shown in the reference. The reference includes a carton: remove the carton and isolate the bottle. Preserve the original slim white shampoo bottle, gold shoulder sleeve, silver pump with its bent spout, black INECTO logo, the distinctive 1st / Shampoo marking, GOLDEN KERATIN & TOP PROTEIN and 850ml details as actually printed. Preserve packaging identity, geometry, colors and readable label text; no new claims or ingredients. Improve edge quality and realistic fine detail, front-facing and upright. Full bottle and complete pump spout uncropped, centered in a portrait frame, about 8 percent transparent padding. Soft neutral ecommerce studio lighting. Genuine transparent alpha background; remove all white backdrop, box, floor, reflection, cast shadow, glow and promotional text. No watermarks. High-quality transparent PNG.",
+  "references": [
+    "C:/Users/Brandshift 01/Desktop/Maroua/New folder (2)/New folder/inecto/public/assets/product-photos/shampoo.webp"
+  ],
+  "png": "shampoo-clean.png"
+}

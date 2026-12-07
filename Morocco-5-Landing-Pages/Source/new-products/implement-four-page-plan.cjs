@@ -1,0 +1,12 @@
+const fs=require('fs');fs.writeFileSync('new-products/product-data.cjs',"module.exports=require('./bundle-data.cjs');\n");
+let f='new-products/build.cjs',s=fs.readFileSync(f,'utf8');
+s=s.replace("const quantityLabels=[1,2,3].map(n=>ar?(p.slug", "const quantityLabels=[1,2,3].map(n=>ar?(p.bundle?(n===1?'مجموعة واحدة':n===2?'مجموعتان':'3 مجموعات'):p.slug");
+s=s.replace(" const primary=(label",` const visual=(kind='hero')=>p.bundle?\`<div class="bundle-display bundle-display--\${kind}" role="img" aria-label="\${e(p.product)}">\${p.items.map((item,i)=>\`<img class="bundle-item bundle-item-\${i}" src="\${asset(item.image)}" alt="" \${kind==='hero'?'fetchpriority="high"':'loading="lazy"'} decoding="async">\`).join('')}</div>\`:'';
+ const contents=()=>p.bundle?\`<section class="section wrap bundle-contents" aria-labelledby="contents-title"><p class="eyebrow">\${t('DANS VOTRE PACK','داخل المجموعة')}</p><h2 id="contents-title">\${t('Voici les deux produits inclus.','هذان هما المنتجان المشمولان.')}</h2><div class="bundle-items-grid">\${p.items.map(item=>\`<article class="bundle-item-card"><img src="\${asset(item.image)}" alt="\${e(item.alt)}" loading="lazy"><div><span>\${t('Inclus dans le pack','مشمول في المجموعة')}</span><h3>\${e(item.name)}</h3><p>\${e(item.detail)}</p></div></article>\`).join('')}</div></section>\`:'';
+ const primary=(label`);
+s=s.replace('<figure class="hero-visual"><img src="${asset(\'product.webp\')}" alt="${e(p.alt)}" width="${p.slug===\'scalp-applicator\'?768:900}" height="${p.slug===\'scalp-applicator\'?339:1200}" fetchpriority="high" decoding="async">','<figure class="hero-visual">${visual()}');
+s=s.replace('<section class="section wrap" id="decouvrir"','${contents()}\n<section class="section wrap" id="decouvrir"');
+s=s.replace('<img class="order-thumb" src="${asset(\'product.webp\')}" alt="" loading="lazy" width="500" height="500">','${visual(\'order\')}');
+s=s.replace('<div class="review-product"><img src="${asset(\'product.webp\')}" alt="" width="52" height="78">','<div class="review-product">${visual(\'review\')}');
+s=s.replace("atelier:['#394b3a','#f5f5ee']", "atelier:['#394b3a','#f5f5ee'],noir:['#172331','#e9cf91']");
+fs.writeFileSync(f,s);

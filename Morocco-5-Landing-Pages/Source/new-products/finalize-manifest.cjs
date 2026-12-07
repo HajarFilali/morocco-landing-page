@@ -1,0 +1,10 @@
+const fs=require('node:fs'),path=require('node:path');
+const file=path.join(__dirname,'asset-manifest.json');
+const m=JSON.parse(fs.readFileSync(file,'utf8'));
+const final=JSON.parse(fs.readFileSync(path.join(__dirname,'asset-final-selection.json'),'utf8'));
+const rejected=m.generated.filter(a=>['mielle-pack','klerma-bottle'].includes(a.id));
+m.generated=m.generated.filter(a=>!['mielle-pack','klerma-bottle','mielle-studio','klerma-studio'].includes(a.id));
+for(const j of final.selected)m.generated.push({id:j.id,prompt:j.prompt,tool:'Built-in ImageGen',output:j.source,saved:j.destination});
+m.rejectedCandidates=rejected;
+m.finalSelectionNote=final.note;
+fs.writeFileSync(file,JSON.stringify(m,null,2));
